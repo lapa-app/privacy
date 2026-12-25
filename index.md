@@ -1,13 +1,23 @@
 <!-- en -->
 # Lapa Privacy Policy
 
-Effective 13 October 2026.
+Effective 26 December 2026.
 
-Lapa is a dog training app: 40 skills in 4 courses, step by step, with a picture for every step, repeats on a schedule and a clicker button. It is published by Maksim Khoroshilov, IE, Armenia. Everything you enter stays on your phone. In short: the app itself collects nothing about you and sends nothing anywhere.
+Lapa is a dog training app: 40 skills in 4 courses, step by step, with a picture for every step, repeats on a schedule and a clicker button. It is published by Maksim Khoroshilov, IE, Armenia. Everything you enter stays on your phone. In short: the app itself sends only anonymous step counters, which say nothing about who you are, and you can turn them off in “Settings”.
 
 ## What the app collects
 
-Nothing. Lapa has no accounts, no sign-up, no ads, no analytics and no crash reports, and we have no servers. The app does not even have permission to use the internet, so by itself it sends nothing anywhere. The only thing on your phone that goes online for Lapa is the Google Play app, when Lapa asks it about the purchase (see “Purchases” below).
+Lapa collects very little, and nothing that tells who you are. It has no accounts, no sign-up, no ads and no crash reports, and we have no servers for your data: your dog’s profile, photo and progress stay on your phone unless you send them yourself. The only thing the app sends by itself is anonymous step counters, described in the next section. Google Play goes online when Lapa asks it about the purchase (see “Purchases” below).
+
+## Step counters
+
+To see which steps people reach, Lapa counts how many installations get to each of these eleven steps: the first start; the clicker pressed; a skill opened; the first “it worked” mark; a paid skill opened; the purchase screen opened; “Buy” tapped; the full course bought; the Google Play window closed without buying; a payment that did not go through; a payment still on its way. About each step the app sends one short message, once per installation. The message holds the name of the step, the Lapa version and build number, the language and region set on the phone, whether this installation of Lapa is new or already had saved progress or settings, the number of the message format, and a random number that is new in every message and serves only to keep the same message from being counted twice if it was sent again.
+
+There is no name, no email address, no phone or installation identifier, nothing about your dog and no photo in the message. The messages do not tell us who you are, so we cannot find or delete “your” records. We cannot promise that the messages from one phone can never be linked together: while Lapa has few users, the language, the region and the time sometimes let us guess that several messages came from one phone. Whose phone it is, we cannot tell.
+
+The messages go over an encrypted connection (HTTPS) to a small program in our Google account (Google Apps Script) and are kept in our Google spreadsheet. Google’s own privacy policy applies to that storage: https://policies.google.com/privacy
+
+To send the messages, since version 1.0.2 the app has permission to use the internet; Lapa itself sends nothing else online, and what the part of Google Play built into the app for payments may send is described under “Purchases”. Without a network the messages wait on the phone; Lapa sends them later, when you open it or reach a new step and there is a network. You can turn the counters off in “Settings” → “Anonymous counters”: then Lapa counts nothing and sends nothing, and the messages that were waiting are erased.
 
 ## Your dog’s profile and progress
 
@@ -19,7 +29,7 @@ The progress file holds your dog’s profile with the photo, the marks for every
 
 ## Purchases
 
-The purchase of the full course is handled by the Google Play app on your phone. Google handles the payment; we never receive your card or bank details. Lapa asks Google Play for two things: the price of the full course and whether you have bought it. It asks when the app starts, on the purchase screen, when you tap “Already paid? Restore your purchase”, and when you come back to the app. Google Play goes online for that, Lapa does not. Google’s privacy policy applies to purchases: https://policies.google.com/privacy
+The purchase of the full course is handled by the Google Play app on your phone. Google handles the payment; we never receive your card or bank details. Lapa asks Google Play for two things: the price of the full course and whether you have bought it. It asks when the app starts, on the purchase screen, when you tap “Already paid? Restore your purchase”, and when you come back to the app. Google Play goes online for that, Lapa does not. The part of Google Play built into the app for payments may also send Google its own service records about how the payments work. Google’s privacy policy applies to purchases and to those records: https://policies.google.com/privacy
 
 ## Android backup
 
@@ -31,11 +41,11 @@ The button “Contact us” opens your email app with a ready email addressed to
 
 ## Keeping and deleting data
 
-Everything Lapa keeps stays on your phone until you delete it. Uninstalling the app deletes all of it at once. The copy that Android keeps in your Google account can be deleted in Google’s backup settings.
+Everything Lapa keeps about you and your dog stays on your phone until you delete it. Uninstalling the app deletes all of it at once, including the messages of the step counters that were still waiting to be sent. The copy that Android keeps in your Google account can be deleted in Google’s backup settings. The messages of the step counters that have already been sent are kept in our Google spreadsheet; they hold nothing that names you or your phone, so we cannot pick out and delete the ones that came from you.
 
 ## Children
 
-The app collects no data about anyone, children included.
+Lapa collects no personal data about anyone, children included. The step counters are anonymous: they do not show who uses the app, an adult or a child.
 
 ## Changes
 
@@ -48,13 +58,23 @@ Questions about your data and this policy: mvkhoroshilov@gmail.com
 <!-- ru -->
 # Политика конфиденциальности приложения Lapa
 
-Действует с 13 октября 2026 года.
+Действует с 26 декабря 2026 года.
 
-Lapa — приложение для дрессировки собак: 40 навыков в 4 курсах, шаг за шагом, с картинкой на каждый шаг, повторами по расписанию и кнопкой кликера. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Всё, что вы вводите, остаётся на вашем телефоне. Коротко: само приложение ничего о вас не собирает и ничего никуда не отправляет.
+Lapa — приложение для дрессировки собак: 40 навыков в 4 курсах, шаг за шагом, с картинкой на каждый шаг, повторами по расписанию и кнопкой кликера. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Всё, что вы вводите, остаётся на вашем телефоне. Коротко: само приложение отправляет только обезличенные счётчики шагов, которые ничего не говорят о том, кто вы, и их можно выключить в «Настройках».
 
 ## Что собирает приложение
 
-Ничего. В Lapa нет аккаунтов, регистрации, рекламы, аналитики и отчётов о сбоях, а серверов у нас нет. У приложения нет даже разрешения на доступ в интернет, поэтому само оно ничего никуда не отправляет. Единственное, что на вашем телефоне выходит в интернет ради Lapa, — приложение Google Play, когда Lapa спрашивает его о покупке (раздел «Покупки» ниже).
+Lapa собирает совсем немного — и ничего такого, по чему можно узнать, кто вы. В приложении нет аккаунтов, регистрации, рекламы и отчётов о сбоях, а серверов для ваших данных у нас нет: профиль собаки, её фото и прогресс остаются на вашем телефоне, пока вы сами их не отправите. Единственное, что приложение отправляет само, — обезличенные счётчики шагов, о них следующий раздел. Google Play выходит в интернет, когда Lapa спрашивает его о покупке (раздел «Покупки» ниже).
+
+## Счётчики шагов
+
+Чтобы видеть, до каких шагов доходят люди, Lapa считает, сколько установок дошло до каждого из одиннадцати шагов: первый запуск; нажат кликер; открыт навык; первая отметка «получилось»; открыт платный навык; открыт экран покупки; нажато «Купить»; куплен полный курс; окно Google Play закрыто без покупки; оплата не прошла; оплата ещё проходит. О каждом шаге приложение отправляет одно короткое сообщение, один раз за установку. В сообщении записаны название шага, версия и номер сборки Lapa, язык и регион, выбранные на телефоне, новая ли это установка Lapa или в ней уже были сохранены прогресс или настройки, номер формата сообщения и случайное число — оно в каждом сообщении новое и нужно только для того, чтобы одно и то же сообщение не посчитали дважды, если оно ушло повторно.
+
+В сообщении нет ни имени, ни адреса почты, ни идентификатора телефона или установки, ни сведений о собаке, ни фото. По сообщениям нам не узнать, кто вы, поэтому найти или удалить «ваши» записи мы не можем. Обещать, что сообщения с одного телефона никак не связать между собой, мы не можем: пока у Lapa мало пользователей, язык, регион и время иногда позволяют догадаться, что несколько сообщений пришли с одного телефона. Чей это телефон, узнать нельзя.
+
+Сообщения уходят по защищённому соединению (HTTPS) в небольшую программу в нашем аккаунте Google (Google Apps Script) и хранятся в нашей Google-таблице. К этому хранению применяется политика конфиденциальности Google: https://policies.google.com/privacy
+
+Чтобы отправлять сообщения, с версии 1.0.2 у приложения есть разрешение на доступ в интернет; больше сама Lapa ничего в интернет не отправляет, а что может отправлять встроенная в приложение часть Google Play для оплаты, сказано в разделе «Покупки». Без сети сообщения ждут на телефоне; Lapa отправит их позже, когда вы откроете её или дойдёте до нового шага и сеть будет. Выключить счётчики можно в «Настройках» → «Обезличенные счётчики»: тогда Lapa ничего не считает и не отправляет, а сообщения, которые ждали отправки, стираются.
 
 ## Профиль собаки и прогресс
 
@@ -66,7 +86,7 @@ Lapa — приложение для дрессировки собак: 40 на�
 
 ## Покупки
 
-Покупку полного курса проводит приложение Google Play на вашем телефоне. Оплату обрабатывает Google; данные вашей карты или банка мы не получаем никогда. Lapa спрашивает у Google Play две вещи: цену полного курса и куплен ли он. Lapa спрашивает об этом при запуске приложения, на экране покупки, когда вы нажимаете «Уже платили? Восстановить оплаченное» и когда возвращаетесь в приложение. В интернет для этого выходит Google Play, а не Lapa. К покупкам применяется политика конфиденциальности Google: https://policies.google.com/privacy
+Покупку полного курса проводит приложение Google Play на вашем телефоне. Оплату обрабатывает Google; данные вашей карты или банка мы не получаем никогда. Lapa спрашивает у Google Play две вещи: цену полного курса и куплен ли он. Lapa спрашивает об этом при запуске приложения, на экране покупки, когда вы нажимаете «Уже платили? Восстановить оплаченное» и когда возвращаетесь в приложение. В интернет для этого выходит Google Play, а не Lapa. Встроенная в приложение часть Google Play для оплаты может ещё отправлять Google свои служебные записи о том, как проходят платежи. К покупкам и к этим записям применяется политика конфиденциальности Google: https://policies.google.com/privacy
 
 ## Резервная копия Android
 
@@ -78,11 +98,11 @@ Lapa — приложение для дрессировки собак: 40 на�
 
 ## Хранение и удаление данных
 
-Всё, что хранит Lapa, остаётся на вашем телефоне, пока вы это не удалите. Удаление приложения удаляет всё сразу. Копию, которую Android хранит в вашем аккаунте Google, можно удалить в настройках резервного копирования Google.
+Всё, что Lapa хранит о вас и вашей собаке, остаётся на вашем телефоне, пока вы это не удалите. Удаление приложения удаляет всё сразу, в том числе сообщения счётчиков шагов, которые ещё ждали отправки. Копию, которую Android хранит в вашем аккаунте Google, можно удалить в настройках резервного копирования Google. Уже отправленные сообщения счётчиков шагов хранятся в нашей Google-таблице; в них нет ничего, что называло бы вас или ваш телефон, поэтому выбрать и удалить те, что пришли от вас, мы не можем.
 
 ## Дети
 
-Приложение не собирает данных ни о ком, в том числе о детях.
+Lapa не собирает персональных данных ни о ком, в том числе о детях. Счётчики шагов обезличены: по ним не узнать, кто пользуется приложением — взрослый или ребёнок.
 
 ## Изменения
 
@@ -95,13 +115,23 @@ Lapa — приложение для дрессировки собак: 40 на�
 <!-- es -->
 # Política de privacidad de la aplicación Lapa
 
-En vigor desde el 13 de octubre de 2026.
+En vigor desde el 26 de diciembre de 2026.
 
-Lapa es una aplicación de adiestramiento canino: 40 habilidades en 4 cursos, paso a paso, con una imagen en cada paso, repasos programados y un botón de clicker. La publica Maksim Khoroshilov, empresario individual (IE), Armenia. Todo lo que pones en la aplicación se queda en tu teléfono. En resumen: la propia aplicación no recopila nada sobre ti y no envía nada a ningún sitio.
+Lapa es una aplicación de adiestramiento canino: 40 habilidades en 4 cursos, paso a paso, con una imagen en cada paso, repasos programados y un botón de clicker. La publica Maksim Khoroshilov, empresario individual (IE), Armenia. Todo lo que pones en la aplicación se queda en tu teléfono. En resumen: la propia aplicación solo envía contadores de pasos anónimos, que no dicen nada sobre quién eres, y puedes desactivarlos en «Ajustes».
 
 ## Qué recopila la aplicación
 
-Nada. Lapa no tiene cuentas, ni registro, ni anuncios, ni analíticas, ni informes de fallos, y nosotros no tenemos servidores. La aplicación ni siquiera tiene permiso para usar internet, así que por sí misma no envía nada a ningún sitio. Lo único de tu teléfono que se conecta a internet cuando usas Lapa es la aplicación Google Play, cuando Lapa le pregunta por la compra (ver «Compras» más abajo).
+Lapa recopila muy poco, y nada que diga quién eres. No tiene cuentas, ni registro, ni anuncios, ni informes de fallos, y nosotros no tenemos servidores para tus datos: el perfil de tu perro, su foto y el progreso se quedan en tu teléfono, salvo que los envíes tú. Lo único que la aplicación envía por sí misma son contadores de pasos anónimos, descritos en la sección siguiente. Google Play se conecta a internet cuando Lapa le pregunta por la compra (ver «Compras» más abajo).
+
+## Contadores de pasos
+
+Para ver a qué pasos llega la gente, Lapa cuenta cuántas instalaciones llegan a cada uno de estos once pasos: el primer inicio; el clicker pulsado; una habilidad abierta; la primera marca de «salió bien»; una habilidad de pago abierta; la pantalla de compra abierta; «Comprar» pulsado; el curso completo comprado; la ventana de Google Play cerrada sin comprar; un pago que no se completó; un pago todavía en curso. Sobre cada paso la aplicación envía un mensaje corto, una sola vez por instalación. El mensaje lleva el nombre del paso, la versión y el número de compilación de Lapa, el idioma y la región configurados en el teléfono, un dato que dice si esta instalación de Lapa es nueva o ya tenía guardados el progreso o los ajustes, el número de formato del mensaje y un número aleatorio que es nuevo en cada mensaje y sirve solo para que el mismo mensaje no se cuente dos veces si se envió otra vez.
+
+En el mensaje no hay nombre, ni dirección de correo, ni identificador del teléfono o de la instalación, ni datos de tu perro, ni foto. Los mensajes no nos dicen quién eres, así que no podemos encontrar ni borrar «tus» registros. No podemos prometer que los mensajes de un mismo teléfono nunca se puedan relacionar entre sí: mientras Lapa tenga pocos usuarios, el idioma, la región y la hora a veces nos permiten suponer que varios mensajes vinieron del mismo teléfono. De quién es ese teléfono, no lo podemos saber.
+
+Los mensajes van por una conexión cifrada (HTTPS) a un pequeño programa de nuestra cuenta de Google (Google Apps Script) y se guardan en nuestra hoja de cálculo de Google. A ese almacenamiento se aplica la política de privacidad de Google: https://policies.google.com/privacy
+
+Para enviar los mensajes, desde la versión 1.0.2 la aplicación tiene permiso para usar internet; Lapa en sí no envía nada más, y lo que puede enviar la parte de Google Play integrada en la aplicación para los pagos se explica en «Compras». Sin red, los mensajes esperan en el teléfono; Lapa los envía más tarde, cuando la abres o llegas a un paso nuevo y hay red. Puedes desactivar los contadores en «Ajustes» → «Contadores anónimos»: entonces Lapa no cuenta nada ni envía nada, y los mensajes que esperaban para enviarse se borran.
 
 ## El perfil de tu perro y el progreso
 
@@ -113,7 +143,7 @@ El archivo de progreso contiene el perfil de tu perro con la foto, las marcas de
 
 ## Compras
 
-La compra del curso completo la gestiona la aplicación Google Play de tu teléfono. Google procesa el pago; nosotros nunca recibimos los datos de tu tarjeta ni de tu banco. Lapa le pregunta dos cosas a Google Play: el precio del curso completo y si ya lo compraste. Pregunta al abrir la aplicación, en la pantalla de compra, cuando pulsas «¿Ya pagaste? Restaurar la compra» y cuando vuelves a la aplicación. Para eso se conecta a internet Google Play, no Lapa. A las compras se aplica la política de privacidad de Google: https://policies.google.com/privacy
+La compra del curso completo la gestiona la aplicación Google Play de tu teléfono. Google procesa el pago; nosotros nunca recibimos los datos de tu tarjeta ni de tu banco. Lapa le pregunta dos cosas a Google Play: el precio del curso completo y si ya lo compraste. Pregunta al abrir la aplicación, en la pantalla de compra, cuando pulsas «¿Ya pagaste? Restaurar la compra» y cuando vuelves a la aplicación. Para eso se conecta a internet Google Play, no Lapa. La parte de Google Play integrada en la aplicación para los pagos también puede enviar a Google sus propios registros de servicio sobre cómo funcionan los pagos. A las compras y a esos registros se aplica la política de privacidad de Google: https://policies.google.com/privacy
 
 ## Copia de seguridad de Android
 
@@ -125,11 +155,11 @@ El botón «Escríbenos» abre tu aplicación de correo con un correo ya prepara
 
 ## Conservación y borrado de datos
 
-Todo lo que guarda Lapa se queda en tu teléfono hasta que tú lo borres. Desinstalar la aplicación lo borra todo de una vez. La copia que Android guarda en tu cuenta de Google se puede borrar en los ajustes de copia de seguridad de Google.
+Todo lo que Lapa guarda sobre ti y tu perro se queda en tu teléfono hasta que tú lo borres. Desinstalar la aplicación lo borra todo de una vez, incluidos los mensajes de los contadores de pasos que aún esperaban para enviarse. La copia que Android guarda en tu cuenta de Google se puede borrar en los ajustes de copia de seguridad de Google. Los mensajes de los contadores de pasos ya enviados se guardan en nuestra hoja de cálculo de Google; no contienen nada que te nombre a ti ni a tu teléfono, así que no podemos escoger y borrar los que vinieron de ti.
 
 ## Niños
 
-La aplicación no recopila datos de nadie, tampoco de los niños.
+Lapa no recopila datos personales de nadie, tampoco de los niños. Los contadores de pasos son anónimos: no permiten saber quién usa la aplicación, si un adulto o un niño.
 
 ## Cambios
 
