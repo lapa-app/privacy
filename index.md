@@ -1,7 +1,7 @@
 <!-- en -->
 # Lapa Privacy Policy
 
-Effective 26 December 2026.
+Effective 31 December 2026.
 
 Lapa is a dog training app: 40 skills in 4 courses, step by step, with a picture for every step, repeats on a schedule and a clicker button. It is published by Maksim Khoroshilov, IE, Armenia. Everything you enter stays on your phone. In short: the app itself sends only anonymous step counters, which say nothing about who you are, and you can turn them off in “Settings”.
 
@@ -31,6 +31,10 @@ The progress file holds your dog’s profile with the photo, the marks for every
 
 The purchase of the full course is handled by the Google Play app on your phone. Google handles the payment; we never receive your card or bank details. Lapa asks Google Play for two things: the price of the full course and whether you have bought it. It asks when the app starts, on the purchase screen, when you tap “Already paid? Restore your purchase”, and when you come back to the app. Google Play goes online for that, Lapa does not. The part of Google Play built into the app for payments may also send Google its own service records about how the payments work. Google’s privacy policy applies to purchases and to those records: https://policies.google.com/privacy
 
+## Rating on Google Play
+
+The card that asks you to rate Lapa is shown by the Google Play app. The line “Rate Lapa in Google Play” in “About” opens the Lapa page in Google Play, or, on a phone without the Google Play app, the same page in the browser. Google receives the rating and the review; the Lapa app itself does not even learn whether you rated it. Google’s privacy policy applies to ratings and reviews: https://policies.google.com/privacy
+
 ## Android backup
 
 If Google backup is on in your phone, Android itself keeps a copy of the progress file and the app’s settings in your Google account, as it does for other apps. We have no access to that copy. You can turn backup off in your phone’s settings.
@@ -58,7 +62,7 @@ Questions about your data and this policy: mvkhoroshilov@gmail.com
 <!-- ru -->
 # Политика конфиденциальности приложения Lapa
 
-Действует с 26 декабря 2026 года.
+Действует с 31 декабря 2026 года.
 
 Lapa — приложение для дрессировки собак: 40 навыков в 4 курсах, шаг за шагом, с картинкой на каждый шаг, повторами по расписанию и кнопкой кликера. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Всё, что вы вводите, остаётся на вашем телефоне. Коротко: само приложение отправляет только обезличенные счётчики шагов, которые ничего не говорят о том, кто вы, и их можно выключить в «Настройках».
 
@@ -88,6 +92,10 @@ Lapa собирает совсем немного — и ничего таког
 
 Покупку полного курса проводит приложение Google Play на вашем телефоне. Оплату обрабатывает Google; данные вашей карты или банка мы не получаем никогда. Lapa спрашивает у Google Play две вещи: цену полного курса и куплен ли он. Lapa спрашивает об этом при запуске приложения, на экране покупки, когда вы нажимаете «Уже платили? Восстановить оплаченное» и когда возвращаетесь в приложение. В интернет для этого выходит Google Play, а не Lapa. Встроенная в приложение часть Google Play для оплаты может ещё отправлять Google свои служебные записи о том, как проходят платежи. К покупкам и к этим записям применяется политика конфиденциальности Google: https://policies.google.com/privacy
 
+## Оценка в Google Play
+
+Карточку с просьбой оценить Lapa показывает приложение Google Play. Пункт «Оценить Lapa в Google Play» в «О приложении» открывает страницу Lapa в Google Play, а на телефоне без приложения Google Play — ту же страницу в браузере. Оценку и отзыв получает Google; само приложение Lapa не узнаёт даже того, поставили ли вы оценку. К оценкам и отзывам применяется политика конфиденциальности Google: https://policies.google.com/privacy
+
 ## Резервная копия Android
 
 Если на телефоне включено резервное копирование Google, Android сам хранит копию файла прогресса и настроек приложения в вашем аккаунте Google, как и у других приложений. У нас доступа к этой копии нет. Выключить копирование можно в настройках телефона.
@@ -115,7 +123,7 @@ Lapa не собирает персональных данных ни о ком,
 <!-- es -->
 # Política de privacidad de la aplicación Lapa
 
-En vigor desde el 26 de diciembre de 2026.
+En vigor desde el 31 de diciembre de 2026.
 
 Lapa es una aplicación de adiestramiento canino: 40 habilidades en 4 cursos, paso a paso, con una imagen en cada paso, repasos programados y un botón de clicker. La publica Maksim Khoroshilov, empresario individual (IE), Armenia. Todo lo que pones en la aplicación se queda en tu teléfono. En resumen: la propia aplicación solo envía contadores de pasos anónimos, que no dicen nada sobre quién eres, y puedes desactivarlos en «Ajustes».
 
@@ -144,6 +152,10 @@ El archivo de progreso contiene el perfil de tu perro con la foto, las marcas de
 ## Compras
 
 La compra del curso completo la gestiona la aplicación Google Play de tu teléfono. Google procesa el pago; nosotros nunca recibimos los datos de tu tarjeta ni de tu banco. Lapa le pregunta dos cosas a Google Play: el precio del curso completo y si ya lo compraste. Pregunta al abrir la aplicación, en la pantalla de compra, cuando pulsas «¿Ya pagaste? Restaurar la compra» y cuando vuelves a la aplicación. Para eso se conecta a internet Google Play, no Lapa. La parte de Google Play integrada en la aplicación para los pagos también puede enviar a Google sus propios registros de servicio sobre cómo funcionan los pagos. A las compras y a esos registros se aplica la política de privacidad de Google: https://policies.google.com/privacy
+
+## Valoración en Google Play
+
+La tarjeta que te pide valorar Lapa la muestra la aplicación Google Play. La línea «Valorar Lapa en Google Play» de «Acerca de la aplicación» abre la página de Lapa en Google Play o, en un teléfono sin la aplicación Google Play, la misma página en el navegador. La valoración y la reseña las recibe Google; la aplicación Lapa ni siquiera llega a saber si la valoraste. A las valoraciones y reseñas se aplica la política de privacidad de Google: https://policies.google.com/privacy
 
 ## Copia de seguridad de Android
 
